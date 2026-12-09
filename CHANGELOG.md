@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.15] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: thick lines from the Display setting reach
+  more boards, the board zoom keeps clue bands on every side, and board
+  refreshes go through the screen.
+
 ## [1.0.14] - 2026-12-09
 
 ### Changed
